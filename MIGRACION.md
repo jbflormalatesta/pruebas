@@ -1,7 +1,7 @@
 # Guía de migración para el área de Sistemas
 
 Sitio oficial del Jardín Botánico Municipal «Florencio Malatesta» (Dirección de Biodiversidad y
-Ecología Urbana · Subsecretaría de Ambiente · Municipalidad de Marcos Paz). Hoy se publica en
+Ecología Urbana · Subsecretaría de Ambiente Sustentable · Municipalidad de Marcos Paz). Hoy se publica en
 `https://jbflormalatesta.github.io/` (GitHub Pages, cuenta del Jardín). Está pensado para mudarse al
 dominio municipal **https://www.marcospazdigital.gob.ar** sin rehacer nada.
 

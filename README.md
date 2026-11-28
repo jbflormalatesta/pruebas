@@ -1,7 +1,7 @@
 # Jardín Botánico Municipal «Florencio Malatesta» · sitio oficial
 
 Sitio del Jardín Botánico Municipal «Florencio Malatesta» (Dirección de Biodiversidad y Ecología
-Urbana · Subsecretaría de Ambiente · Municipalidad de Marcos Paz). Es un sitio estático: páginas HTML,
+Urbana · Subsecretaría de Ambiente Sustentable · Municipalidad de Marcos Paz). Es un sitio estático: páginas HTML,
 una hoja de estilos y un poco de JavaScript, sin base de datos ni compilación. Lo que está en este
 repositorio es exactamente lo que se publica.
 
